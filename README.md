@@ -1,3 +1,7 @@
+> **⚠️ DEPRECATED**: This plugin is no longer maintained. Do not install it in a shop.
+> Use the official [Paysera plugin for PrestaShop](https://github.com/paysera/plugin-payment-prestashop-classic) instead.
+> This repository is archived and will not receive updates, bug fixes, or security patches.
+
 plugin-prestashop
 =================
 
